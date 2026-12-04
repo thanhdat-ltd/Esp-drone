@@ -1,1 +1,1 @@
-Use EasyEDA to open the peoject, this PCB still in upgrading.
+Use EasyEDA to open the project, this PCB still in upgrading.
